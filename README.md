@@ -32,4 +32,4 @@ npm run dev
 
 ## Author
 
-Vishnu
+Junais Nissar
